@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job Application"
+  short_description: "Research and prepare tailored job applications"
+  default_prompt: "Use $job-application to find suitable jobs in Ireland, prioritize Cork and Munster, and update my tracker."
